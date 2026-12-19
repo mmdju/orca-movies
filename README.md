@@ -103,7 +103,7 @@ The Telegram menu lists start, random, sub, and language. To search, just send a
 * **Year-aware matching:** remakes and same-name titles don't get mixed up.
 * **Storage:** profiles, watchlists, and follows in a managed database.
 * **Scheduled jobs:** release checks and notifications run on their own.
-* **Caching:** edge cache keeps responses fast.
+* **Caching:** persistent cache keeps menus and searches fast.
 
 ---
 
