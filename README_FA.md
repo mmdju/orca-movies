@@ -1,4 +1,4 @@
-[**English Version**](./README.md) | [**نسخه فارسی**](./README_FA.md)
+[**English Version**](./README.md)
 
 ---
 # ربات تلگرام اورکا موویز | Orca Movies

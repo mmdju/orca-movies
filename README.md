@@ -1,4 +1,4 @@
-[**نسخه فارسی**](./README_FA.md) | [**English Version**](./README.md)
+[**نسخه فارسی**](./README_FA.md)
 
 ---
 # Orca Movies — Telegram Bot
